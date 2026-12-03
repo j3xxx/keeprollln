@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101010">
+<meta name="description" content="Keep Roll'n — independent video production for sport, people and brands. Films with feeling. Frames that stay with you.">
+<title>Keep Roll'n — Films with feeling.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#101010;--panel:#191919;--ink:#f5f3ee;--muted:#a6a39d;--acid:#d5ff45;--line:#30302d;--max:1200px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}button{font:inherit}
+.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font:700 27px 'Oswald',sans-serif;letter-spacing:-.7px;text-transform:uppercase}.brand span{color:var(--acid)}.navlinks{display:flex;gap:30px;align-items:center;font-size:12px;text-transform:uppercase;letter-spacing:1.4px;color:#d2d0ca}.navlinks a:hover{color:var(--acid)}.nav-cta{padding:12px 17px;border:1px solid #666;border-radius:2px}
+.hero{min-height:690px;display:grid;grid-template-columns:1.03fr .97fr;gap:40px;align-items:center;padding:70px 0 82px}.eyebrow{color:var(--acid);font-size:11px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase}.hero h1{font:600 clamp(70px,10vw,140px)/.88 'Oswald',sans-serif;letter-spacing:-3px;text-transform:uppercase;margin:24px 0}.hero h1 em{font-style:normal;color:var(--acid)}.hero-copy{max-width:450px;color:#b7b4ad;line-height:1.8;font-size:15px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 20px;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;border:1px solid var(--acid);background:var(--acid);color:#111;transition:.2s}.btn:hover{background:transparent;color:var(--acid)}.btn.ghost{background:transparent;color:var(--ink);border-color:#555}.btn.ghost:hover{border-color:var(--acid);color:var(--acid)}.hero-visual{height:540px;position:relative;overflow:hidden;background:#252525}.hero-visual:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.65))}.hero-visual img{filter:saturate(.72);transition:transform 1s}.hero-visual:hover img{transform:scale(1.04)}.frame-tag{position:absolute;z-index:1;bottom:24px;left:25px;font:500 13px 'Oswald',sans-serif;letter-spacing:2px;text-transform:uppercase}.frame-tag span{color:var(--acid)}
+.ticker{border-block:1px solid var(--line);padding:19px 0;overflow:hidden;white-space:nowrap;color:var(--acid);font:500 18px 'Oswald',sans-serif;letter-spacing:3px;text-transform:uppercase}.ticker span{padding:0 28px}.section{padding:110px 0}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:42px}.section h2{font:500 clamp(46px,6vw,76px)/.95 'Oswald',sans-serif;letter-spacing:-1px;text-transform:uppercase;margin:13px 0 0}.section-intro{max-width:360px;color:var(--muted);font-size:14px;line-height:1.8}
+.work-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.work-card{position:relative;min-height:360px;overflow:hidden;background:var(--panel)}.work-card.tall{min-height:560px;grid-row:span 2}.work-card img{position:absolute;inset:0;filter:brightness(.72) saturate(.7);transition:transform .8s,filter .8s}.work-card:hover img{transform:scale(1.04);filter:brightness(.85) saturate(.9)}.work-card:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.8))}.work-info{position:absolute;z-index:1;bottom:25px;left:27px}.work-info small{color:var(--acid);letter-spacing:2px;text-transform:uppercase;font-size:10px}.work-info h3{font:500 32px 'Oswald',sans-serif;text-transform:uppercase;margin:8px 0 0}
+.services{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.service{padding:28px 22px 30px 0;border-right:1px solid var(--line)}.service:not(:first-child){padding-left:22px}.service:last-child{border:0}.service b{font:500 24px 'Oswald',sans-serif;text-transform:uppercase}.service p{font-size:13px;line-height:1.7;color:var(--muted);margin-bottom:0}
+.statement{background:var(--acid);color:#111;padding:90px 0}.statement .eyebrow{color:#333}.statement h2{font:600 clamp(54px,8vw,100px)/.92 'Oswald',sans-serif;text-transform:uppercase;letter-spacing:-2px;max-width:900px;margin:22px 0 30px}.statement p{max-width:480px;line-height:1.8;color:#343a20;font-size:14px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.contact h2{font:500 clamp(56px,8vw,96px)/.9 'Oswald',sans-serif;text-transform:uppercase;margin:16px 0}.contact p{color:var(--muted);line-height:1.8;max-width:420px}.contact-card{border:1px solid var(--line);padding:35px;background:var(--panel)}.contact-card h3{font:500 28px 'Oswald',sans-serif;text-transform:uppercase;margin:0 0 12px}.contact-card p{font-size:13px}.contact-card .btn{width:100%;margin-top:12px}.footer{border-top:1px solid var(--line);padding:25px 0;color:#888;font-size:11px;letter-spacing:1px;text-transform:uppercase;display:flex;justify-content:space-between;gap:15px}.footer a:hover{color:var(--acid)}
+@media(max-width:760px){.wrap{width:min(100% - 34px,var(--max))}.nav{height:70px}.navlinks a:not(.nav-cta){display:none}.hero{grid-template-columns:1fr;padding:65px 0 55px;gap:35px;min-height:0}.hero h1{font-size:clamp(76px,19vw,116px)}.hero-visual{height:390px}.section{padding:75px 0}.section-head{display:block}.section-intro{margin-top:18px}.work-grid{grid-template-columns:1fr}.work-card,.work-card.tall{min-height:340px;grid-row:auto}.services{grid-template-columns:1fr 1fr}.service{padding:22px 14px 22px 0}.service:not(:first-child){padding-left:14px}.service:nth-child(2){border-right:0}.service:nth-child(3){padding-left:0;border-top:1px solid var(--line)}.service:nth-child(4){border-top:1px solid var(--line)}.statement{padding:70px 0}.contact{grid-template-columns:1fr;gap:25px}.contact-card{padding:25px}.footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+<a class="brand" href="#top">KEEP <span>ROLL'N</span></a>
+<nav class="navlinks" aria-label="Main navigation"><a href="#work">Work</a><a href="#services">What we do</a><a href="#about">About</a><a class="nav-cta" href="https://www.instagram.com/keep.rollln/" target="_blank" rel="noreferrer">Let's talk ↗</a></nav>
+</header>
+<main id="top">
+<section class="wrap hero">
+<div><div class="eyebrow">Independent video production</div><h1>Make it<br><em>move.</em></h1><p class="hero-copy">We make films that capture the energy, emotion and people behind the moment. From the first whistle to the final frame, every story deserves to be felt.</p><div class="actions"><a class="btn" href="#work">Explore the work ↘</a><a class="btn ghost" href="https://www.instagram.com/keep.rollln/" target="_blank" rel="noreferrer">Instagram ↗</a></div></div>
+<div class="hero-visual"><img src="https://images.unsplash.com/photo-1461896836934-¿?auto=format&fit=crop&w=1200&q=85" onerror="this.src='https://images.unsplash.com/photo-1461896836934-¿?auto=format&fit=crop&w=1200&q=85'" alt="Athlete running on a track"><div class="frame-tag">Stories in motion <span> / 001</span></div></div>
+</section>
+<div class="ticker"><span>SPORTS FILMS ✳</span><span>ATHLETE STORIES ✳</span><span>LIVE EVENTS ✳</span><span>BRAND FILMS ✳</span><span>SPORTS FILMS ✳</span></div>
+<section class="wrap section" id="work">
+<div class="section-head"><div><div class="eyebrow">The kind of stories we tell</div><h2>Built around<br>the moment.</h2></div><p class="section-intro">Fast, human, high-energy visuals. A few frames that show the worlds we love to work in. Replace these sample visuals with your own strongest films before launch.</p></div>
+<div class="work-grid">
+<article class="work-card tall"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1200&q=85" alt="Cyclist riding during a race"><div class="work-info"><small>01 / Sport</small><h3>Every second counts</h3></div></article>
+<article class="work-card"><img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=1000&q=85" alt="Athlete swimming in a pool"><div class="work-info"><small>02 / Athlete stories</small><h3>More than the result</h3></div></article>
+<article class="work-card"><img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1000&q=85" alt="Crowd at a live event"><div class="work-info"><small>03 / Live experiences</small><h3>Feel the atmosphere</h3></div></article>
+</div>
+</section>
+<section class="wrap section" id="services">
+<div class="section-head"><div><div class="eyebrow">What we bring to the table</div><h2>From idea<br>to impact.</h2></div><p class="section-intro">A small, focused creative team for brands, athletes and events that want their stories told with intention.</p></div>
+<div class="services">
+<div class="service"><b>Sports films</b><p>Matchday energy, tournaments, behind-the-scenes and the moments between the action.</p></div>
+<div class="service"><b>Athlete stories</b><p>Personal journeys, profiles and documentary-style films built around real people.</p></div>
+<div class="service"><b>Event coverage</b><p>Dynamic event films and recaps that bring the atmosphere back to life.</p></div>
+<div class="service"><b>Brand content</b><p>Social-first campaigns, product stories and visual content with a point of view.</p></div>
+</div>
+</section>
+<section class="statement" id="about"><div class="wrap"><div class="eyebrow">Our point of view</div><h2>Don't just show what happened. Make people feel it.</h2><p>Keep Roll'n is about movement, momentum and the human stories behind the action. We care about the details, the atmosphere and the frame that makes someone stop scrolling.</p></div></section>
+<section class="wrap section contact" id="contact">
+<div><div class="eyebrow">Have a story in mind?</div><h2>Let's make<br>some noise.</h2><p>Tell us what you're building, who it's for and when you need it. We'll take it from there.</p></div>
+<div class="contact-card"><h3>Start a conversation</h3><p>For projects, collaborations, event coverage and creative enquiries, reach us on Instagram.</p><a class="btn" href="https://www.instagram.com/keep.rollln/" target="_blank" rel="noreferrer">Message Keep Roll'n ↗</a></div>
+</section>
+</main>
+<footer class="wrap footer"><span>© <span id="year"></span> Keep Roll'n. All frames reserved.</span><a href="https://www.instagram.com/keep.rollln/" target="_blank" rel="noreferrer">Follow along on Instagram ↗</a></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
